@@ -1,0 +1,106 @@
+﻿variable,kind,subgroup,iv,M1,M2,M3,M4,M5
+NAME_CONTRACT_TYPE,basic,Hồ sơ vay cơ bản,0.014204965123951493,False,False,False,False,False
+FLAG_OWN_CAR,basic,Hồ sơ vay cơ bản,0.006438142205387087,False,False,False,False,False
+FLAG_OWN_REALTY,basic,Hồ sơ vay cơ bản,0.0002586174385070602,False,False,False,False,False
+CNT_CHILDREN,basic,Hồ sơ vay cơ bản,0.005638900004235364,False,False,False,False,False
+AMT_INCOME_TOTAL,basic,Hồ sơ vay cơ bản,0.011764186104568414,False,False,False,False,False
+AMT_CREDIT,basic,Hồ sơ vay cơ bản,0.028219387973199443,False,False,False,False,False
+AMT_ANNUITY,basic,Hồ sơ vay cơ bản,0.014245334722256689,False,False,False,False,False
+AMT_GOODS_PRICE,basic,Hồ sơ vay cơ bản,0.052266035631486324,True,True,False,False,True
+NAME_TYPE_SUITE,alt,Hành vi nộp hồ sơ và giấy tờ,0.0016237802651033787,False,False,False,False,False
+NAME_INCOME_TYPE,basic,Hồ sơ vay cơ bản,0.05462493704223817,False,False,False,False,False
+NAME_EDUCATION_TYPE,basic,Hồ sơ vay cơ bản,0.048153130390184214,True,True,True,True,True
+NAME_FAMILY_STATUS,basic,Hồ sơ vay cơ bản,0.022797486993620462,True,True,True,True,True
+NAME_HOUSING_TYPE,basic,Hồ sơ vay cơ bản,0.01472415819948287,False,False,False,False,False
+REGION_POPULATION_RELATIVE,alt,Nơi ở và khu vực,0.03184351749694823,False,False,False,False,False
+OWN_CAR_AGE,basic,Hồ sơ vay cơ bản,0.0218908621937776,True,True,True,True,True
+FLAG_MOBIL,alt,Điện thoại và email,0.0,False,False,False,False,False
+FLAG_EMP_PHONE,alt,Điện thoại và email,0.032701904006181434,False,False,False,False,False
+FLAG_WORK_PHONE,alt,Điện thoại và email,0.01006182526421304,False,False,False,False,False
+FLAG_CONT_MOBILE,alt,Điện thoại và email,0.0,False,False,False,False,False
+FLAG_PHONE,alt,Điện thoại và email,0.007857344498879617,False,False,False,False,False
+FLAG_EMAIL,alt,Điện thoại và email,8.258843918235298e-06,False,False,False,False,False
+OCCUPATION_TYPE,basic,Hồ sơ vay cơ bản,0.07271979185877056,True,True,True,True,True
+CNT_FAM_MEMBERS,basic,Hồ sơ vay cơ bản,0.003221671467055559,False,False,False,False,False
+REGION_RATING_CLIENT,alt,Nơi ở và khu vực,0.048234616365475436,False,False,False,False,False
+REGION_RATING_CLIENT_W_CITY,alt,Nơi ở và khu vực,0.051989232760423346,False,True,True,True,True
+WEEKDAY_APPR_PROCESS_START,alt,Hành vi nộp hồ sơ và giấy tờ,0.0008371803624305987,False,False,False,False,False
+HOUR_APPR_PROCESS_START,alt,Hành vi nộp hồ sơ và giấy tờ,0.01063730919372693,False,False,False,False,False
+REG_REGION_NOT_LIVE_REGION,alt,Nơi ở và khu vực,0.0,False,False,False,False,False
+REG_REGION_NOT_WORK_REGION,alt,Nơi ở và khu vực,0.0005035552035322735,False,False,False,False,False
+LIVE_REGION_NOT_WORK_REGION,alt,Nơi ở và khu vực,0.0,False,False,False,False,False
+REG_CITY_NOT_LIVE_CITY,alt,Nơi ở và khu vực,0.02336013683517137,False,True,True,True,True
+REG_CITY_NOT_WORK_CITY,alt,Nơi ở và khu vực,0.032574940133415775,False,False,False,False,False
+LIVE_CITY_NOT_WORK_CITY,alt,Nơi ở và khu vực,0.013667791040191236,False,False,False,False,False
+ORGANIZATION_TYPE,basic,Hồ sơ vay cơ bản,0.05681629399483988,True,True,False,True,True
+EXT_SOURCE_1,external,Điểm tín dụng bên ngoài,0.1473636564175999,False,False,False,True,True
+EXT_SOURCE_2,external,Điểm tín dụng bên ngoài,0.3047008897462505,False,False,False,True,True
+EXT_SOURCE_3,external,Điểm tín dụng bên ngoài,0.32387794744759274,False,False,False,True,True
+APARTMENTS_AVG,alt,Nơi ở và khu vực,0.03074723054738781,False,False,False,False,False
+BASEMENTAREA_AVG,alt,Nơi ở và khu vực,0.02046102541680434,False,False,False,False,False
+YEARS_BEGINEXPLUATATION_AVG,alt,Nơi ở và khu vực,0.026958147113392977,False,False,False,False,False
+YEARS_BUILD_AVG,alt,Nơi ở và khu vực,0.015292697049087162,False,False,False,False,False
+COMMONAREA_AVG,alt,Nơi ở và khu vực,0.012644616401814107,False,False,False,False,False
+ELEVATORS_AVG,alt,Nơi ở và khu vực,0.030623093779949543,False,False,False,False,False
+ENTRANCES_AVG,alt,Nơi ở và khu vực,0.026107202891467472,False,False,False,False,False
+FLOORSMAX_AVG,alt,Nơi ở và khu vực,0.03556602671180767,False,True,True,True,True
+FLOORSMIN_AVG,alt,Nơi ở và khu vực,0.017633114979381,False,False,False,False,False
+LANDAREA_AVG,alt,Nơi ở và khu vực,0.01495546504209665,False,False,False,False,False
+LIVINGAPARTMENTS_AVG,alt,Nơi ở và khu vực,0.015343412495563192,False,False,False,False,False
+LIVINGAREA_AVG,alt,Nơi ở và khu vực,0.03192541623845701,False,False,False,False,False
+NONLIVINGAPARTMENTS_AVG,alt,Nơi ở và khu vực,0.010363614067864863,False,False,False,False,False
+NONLIVINGAREA_AVG,alt,Nơi ở và khu vực,0.021026451063492164,False,False,False,False,False
+FONDKAPREMONT_MODE,alt,Nơi ở và khu vực,0.011332978831287505,False,False,False,False,False
+HOUSETYPE_MODE,alt,Nơi ở và khu vực,0.020894928055810648,False,False,False,False,False
+WALLSMATERIAL_MODE,alt,Nơi ở và khu vực,0.025298341347917752,False,False,False,False,False
+EMERGENCYSTATE_MODE,alt,Nơi ở và khu vực,0.022566059390017434,False,False,False,False,False
+OBS_30_CNT_SOCIAL_CIRCLE,alt,Mạng lưới xã hội,0.001778630373817786,False,False,False,False,False
+DEF_30_CNT_SOCIAL_CIRCLE,alt,Mạng lưới xã hội,0.013010014558769052,False,False,False,False,False
+OBS_60_CNT_SOCIAL_CIRCLE,alt,Mạng lưới xã hội,0.001709349682399369,False,False,False,False,False
+DEF_60_CNT_SOCIAL_CIRCLE,alt,Mạng lưới xã hội,0.012163209942279023,False,False,False,False,False
+AMT_REQ_CREDIT_BUREAU_HOUR,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.014893305347634021,False,False,False,False,False
+AMT_REQ_CREDIT_BUREAU_DAY,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.014893305347634021,False,False,False,False,False
+AMT_REQ_CREDIT_BUREAU_WEEK,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.014893305347634021,False,False,False,False,False
+AMT_REQ_CREDIT_BUREAU_MON,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.015206603912884108,False,False,False,False,False
+AMT_REQ_CREDIT_BUREAU_QRT,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.01623999631652666,False,False,False,False,False
+AMT_REQ_CREDIT_BUREAU_YEAR,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.019232705647789727,False,False,False,False,False
+AGE_YEARS,basic,Hồ sơ vay cơ bản,0.08576250746152098,True,True,True,False,False
+EMPLOYED_YEARS,basic,Hồ sơ vay cơ bản,0.11339840680705283,True,True,True,True,True
+YEARS_ID_PUBLISH,alt,Hành vi nộp hồ sơ và giấy tờ,0.037118610230925914,False,True,False,False,True
+YEARS_REGISTRATION,alt,Hành vi nộp hồ sơ và giấy tờ,0.028053697981414306,False,True,True,False,True
+YEARS_LAST_PHONE_CHANGE,alt,Điện thoại và email,0.04451325362324308,False,True,True,True,True
+CREDIT_INCOME_RATIO,basic,Hồ sơ vay cơ bản,0.003558361225057279,False,False,False,False,False
+ANNUITY_INCOME_RATIO,basic,Hồ sơ vay cơ bản,0.0065971283019492085,False,False,False,False,False
+ANNUITY_CREDIT_RATIO,basic,Hồ sơ vay cơ bản,0.04043477578346184,False,False,False,False,False
+GOODS_CREDIT_RATIO,basic,Hồ sơ vay cơ bản,0.07264089758360263,True,True,True,True,True
+EMPLOYED_AGE_RATIO,basic,Hồ sơ vay cơ bản,0.09102465436684826,False,False,False,False,False
+INCOME_PER_PERSON,basic,Hồ sơ vay cơ bản,0.004521044638827237,False,False,False,False,False
+DOC_COUNT,alt,Hành vi nộp hồ sơ và giấy tờ,0.014255769448191971,False,False,False,False,False
+BUR_CNT,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.01381779716007855,False,False,False,False,False
+BUR_ACTIVE_CNT,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.054973120125665215,False,False,True,False,False
+BUR_ACTIVE_RATIO,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.09117652123417719,False,False,True,True,False
+BUR_NEW_2Y_CNT,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.06961516920816686,False,False,False,False,False
+BUR_YEARS_SINCE_LAST,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.08455346243916483,False,False,True,False,False
+BUR_YEARS_SINCE_FIRST,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.07364961394075573,False,False,False,False,False
+BUR_OVERDUE_NOW_CNT,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.013359775387590664,False,False,False,False,False
+BUR_MAX_OVERDUE_AMT,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.02245280814971807,False,False,True,True,False
+BUR_OVERDUE_SUM,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.013359775387590664,False,False,False,False,False
+BUR_PROLONG_SUM,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.013359775387590664,False,False,False,False,False
+BUR_DEBT_ACTIVE_SUM,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.020786264842636796,False,False,False,False,False
+BUR_CREDIT_ACTIVE_SUM,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.0013644033457042236,False,False,False,False,False
+BUR_CARD_CNT,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.024979917673076328,False,False,False,False,False
+BUR_MICRO_CNT,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.013359775387590664,False,False,False,False,False
+BUR_YEARS_TO_END_MAX,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.04411662738778108,False,False,False,False,False
+BUR_DEBT_CREDIT_RATIO,history,Lịch sử tín dụng ở tổ chức khác (bureau),0.057082124993405085,False,False,True,True,False
+PREV_CNT,history,Hồ sơ vay cũ tại Home Credit,0.010584553060982764,False,False,False,False,False
+PREV_APPROVED_CNT,history,Hồ sơ vay cũ tại Home Credit,0.018668431066152756,False,False,False,False,False
+PREV_REFUSED_CNT,history,Hồ sơ vay cũ tại Home Credit,0.05552194537110686,False,False,False,False,False
+PREV_REFUSED_RATIO,history,Hồ sơ vay cũ tại Home Credit,0.07024103680929465,False,False,True,True,False
+PREV_REFUSED_2Y_CNT,history,Hồ sơ vay cũ tại Home Credit,0.06594164365710432,False,False,False,False,False
+PREV_LAST_REFUSED,history,Hồ sơ vay cũ tại Home Credit,0.04042051798623753,False,False,False,False,False
+PREV_YEARS_SINCE_LAST,history,Hồ sơ vay cũ tại Home Credit,0.014078961043203442,False,False,False,False,False
+PREV_APP_CREDIT_RATIO_MEAN,history,Hồ sơ vay cũ tại Home Credit,0.04529875360592136,False,False,True,True,False
+PREV_CNT_PAYMENT_MEAN,history,Hồ sơ vay cũ tại Home Credit,0.018417896371582664,False,False,False,False,False
+PREV_HIGH_YIELD_RATIO,history,Hồ sơ vay cũ tại Home Credit,0.02731569849456323,False,False,True,True,False
+PREV_DOWN_PAYMENT_MEAN,history,Hồ sơ vay cũ tại Home Credit,0.017789769341138396,False,False,False,False,False
+PREV_ACTIVE_CNT,history,Hồ sơ vay cũ tại Home Credit,0.005534707894999544,False,False,False,False,False
