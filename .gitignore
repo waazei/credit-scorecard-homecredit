@@ -1,0 +1,15 @@
+# Dữ liệu Kaggle: không đưa lên GitHub (file lớn, luật cuộc thi không cho phát tán lại)
+data/
+*.csv
+!output/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
